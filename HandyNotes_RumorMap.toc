@@ -6,6 +6,8 @@
 ## Notes: Shows Azj-Kahet Rumor Brokers and Pact treasures on the map
 ## IconAtlas: notoriety-32x32
 ## Author: Numy
+## X-GameType: [Game]
+## X-GameFamily: [Family]
 ## Version: @project-version@
 ## SavedVariables: HandyNotes_RumorMapDB
 ## X-Curse-Project-ID: 1097435
